@@ -7,6 +7,15 @@
 
 **PRO-DATA SCIENTIST DASHBOARD** adalah asisten cerdas berbasis web yang dibangun untuk mempermudah pekerjaan Data Scientist, Engineer, dan Developer. Aplikasi ini mengintegrasikan kekuatan **LLM (Large Language Models)** melalui OpenRouter API GROK dengan antarmuka web modern untuk melakukan analisis data, peringkasan dokumen, dan *code review* secara otomatis.
 
+---
+
+## 📸 Tampilan Antarmuka
+
+![Tampilan Dashboard](PRO-DATA%20SCIENTIST%20DASHBOARD/picture/127.0.0.1_5001.png)
+> Dashboard memiliki desain futuristik dengan gradasi Biru-Hijau, mendukung *Drag & Drop* file, dan respons yang terformat rapi (Monospace untuk kode).
+
+---
+
 ## ✨ Fitur Utama
 
 Aplikasi ini dirancang dengan 5 mode operasi utama:
@@ -41,13 +50,6 @@ Aplikasi ini dirancang dengan 5 mode operasi utama:
 * **Data Processing:** Pandas, NumPy
 * **File Handling:** PyPDF2 (PDF Parsing), BeautifulSoup4 (Web Scraping)
 * **AI Integration:** Requests (REST API ke OpenRouter/Grok-4)
-
----
-
-## 📸 Tampilan Antarmuka
-
-![Tampilan Dashboard](PRO-DATA%20SCIENTIST%20DASHBOARD/picture/127.0.0.1_5001.png)
-> Dashboard memiliki desain futuristik dengan gradasi Biru-Hijau, mendukung *Drag & Drop* file, dan respons yang terformat rapi (Monospace untuk kode).
 
 ---
 
