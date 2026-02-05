@@ -46,7 +46,7 @@ Aplikasi ini dirancang dengan 5 mode operasi utama:
 
 ## 📸 Tampilan Antarmuka
 
-*(Kamu bisa menambahkan screenshot dashboard di sini nanti)*
+![Tampilan Dashboard](PRO-DATA%20SCIENTIST%20DASHBOARD/picture/127.0.0.1_5001.png)
 > Dashboard memiliki desain futuristik dengan gradasi Biru-Hijau, mendukung *Drag & Drop* file, dan respons yang terformat rapi (Monospace untuk kode).
 
 ---
@@ -57,5 +57,5 @@ Ikuti langkah berikut untuk menjalankan proyek ini di komputer lokal Anda:
 
 ### 1. Clone Repository
 ```bash
-git clone [https://github.com/username-anda/AI-DataScience-Dashboard.git](https://github.com/username-anda/AI-DataScience-Dashboard.git)
-cd AI-DataScience-Dashboard
+git clone [https://github.com/Ripanrz/PRO-DATA-SCIENTIST-DASHBOARD](https://github.com/Ripanrz/PRO-DATA-SCIENTIST-DASHBOARD)
+cd PRO-DATA-SCIENTIST-DASHBOARD
