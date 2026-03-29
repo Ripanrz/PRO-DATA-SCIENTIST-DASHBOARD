@@ -9,9 +9,9 @@ UPLOAD_FOLDER = 'uploads'
 os.makedirs(UPLOAD_FOLDER, exist_ok=True)
 
 # API Configuration
-OPENROUTER_API_KEY = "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"
-OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
-MODEL = "x-ai/grok-4-fast"
+OPENROUTER_API_KEY = "RAHASIA YA..."
+OPENROUTER_BASE_URL = "RAHASIA YA..."
+MODEL = "RAHASIA JUGA..."
 
 # Simulasi database history (Sederhana)
 chat_histories = []
